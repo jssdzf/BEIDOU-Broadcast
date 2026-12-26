@@ -1,0 +1,18 @@
+{
+  "status": "PASSED",
+  "protocol_runs": 8800,
+  "serial_runs": 2000,
+  "protocol_configurations": 44,
+  "serial_configurations": 10,
+  "repetitions_per_configuration": 200,
+  "master_seed": 20261226,
+  "aggregate_metrics_recomputed": true,
+  "figures_png_and_vector_pdf": 6,
+  "framework_figures_grayscale": true,
+  "headline": {
+    "protocol_1000_eps005_min": 62.115,
+    "serial_1000_eps005_min": 1107.58,
+    "speedup_1000_eps005": 17.831119697335584,
+    "speedup_1000_eps020": 20.980839048003226
+  }
+}

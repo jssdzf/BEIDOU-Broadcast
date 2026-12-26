@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+work_journal_revision/
+AdHoc_Networks_最终提交材料/
+~$*.docx
+.DS_Store
+Thumbs.db

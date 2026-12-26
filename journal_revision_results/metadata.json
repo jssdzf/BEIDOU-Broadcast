@@ -1,0 +1,18 @@
+{
+  "protocol": "Alternating G/A rounds; K blind ACKs; direct single-target ARR",
+  "delta_seconds": 60,
+  "seed": 20261226,
+  "reps": 200,
+  "r_g": "ceil(3*log2(n))",
+  "k_ack": 3,
+  "l_arr": 10,
+  "quick": false,
+  "assumptions": [
+    "single-frame message",
+    "complete membership and synchronized rounds",
+    "independent message/ACK losses",
+    "one uplink per terminal per round",
+    "unlimited aggregate satellite/ground-center scheduling capacity",
+    "no propagation or queueing delay beyond the token interval"
+  ]
+}
